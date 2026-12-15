@@ -1,29 +1,103 @@
+// SERVICES ARRAY
+
 const services = [
-    { icon: "fa-camera", name: "Wedding Photography" },
-    { icon: "fa-user", name: "Portrait Shoots" },
-    { icon: "fa-calendar-days", name: "Events" },
-    { icon: "fa-clapperboard", name: "Pre-Wedding Shoots" },
-    { icon: "fa-video", name: "Candid Photography" },
-    { icon: "fa-play", name: "Productions" }
+    {
+        name: "Wedding Photography",
+        description: "Beautiful memories of your special day.",
+        price: 30000,
+        image: "Images/wedding.jpg.jpeg"
+    },
+    {
+        name: "Bridal Portraits",
+        description: "Elegant portraits of the bride.",
+        price: 10000,
+        image: "Images/bridal.jpg.jpeg"
+    },
+    {
+        name: "Pre-Wedding Shoots",
+        description: "Capture your love story before the wedding.",
+        price: 15000,
+        image: "Images/prewedding.jpg.jpeg"
+    },
+    {
+        name: "Wedding Decorations",
+        description: "Capture every beautiful decoration detail.",
+        price: 8000,
+        image: "Images/decoration.jpg.jpeg"
+    },
+    {
+        name: "Candid Photography",
+        description: "Natural smiles and unforgettable moments.",
+        price: 12000,
+        image: "Images/candid.jpg.jpeg"
+    },
+    {
+        name: "Event Photography",
+        description: "Professional photography for special events.",
+        price: 18000,
+        image: "Images/events.jpg.jpeg"
+    }
 ];
 
-const serviceContainer =
-    document.getElementById("service-container");
 
-services.forEach(function(service) {
+// DISPLAY SERVICE CARDS
 
-    const card = document.createElement("div");
+const serviceContainer = document.getElementById("serviceContainer");
 
-    card.className = "service-card";
+if (serviceContainer) {
+    let bookingCount = 0;
 
-    card.innerHTML = `
-        <i class="fa-solid ${service.icon}"></i>
-        <h3>${service.name}</h3>
-    `;
+const bookingsButton = document.getElementById("bookingsButton");
 
-    serviceContainer.appendChild(card);
+    services.forEach(function(service) {
+        
+        const card = document.createElement("article");
+        card.className = "service-card";
+
+        card.innerHTML = `
+            <img src="${service.image}" alt="${service.name}">
+            <h3>${service.name}</h3>
+            <p>${service.description}</p>
+            <h4>₹${service.price.toLocaleString("en-IN")}</h4>
+            <button class="add-cart">Enquire Now</button>
+        `;
+
+        serviceContainer.appendChild(card);
+
+    });
+
+} else {
+    console.error("Service container not found. Check the HTML ID.");
+}
+
+
+
+// BOOKINGS COUNTER
+
+let bookingCount = 0;
+
+const bookingsButton = document.getElementById("bookingsButton");
+const bookingMessage = document.getElementById("bookingMessage");
+
+const enquireButtons = document.querySelectorAll(".add-cart");
+
+enquireButtons.forEach(function(button, index) {
+
+    button.addEventListener("click", function() {
+
+        bookingCount++;
+
+        bookingsButton.textContent = "Bookings (" + bookingCount + ")";
+
+        const selectedService = services[index];
+
+        bookingMessage.textContent =
+            selectedService.name + " added to your booking enquiries!";
+
+    });
 
 });
+
 
 // CONTACT FORM VALIDATION
 
@@ -91,6 +165,22 @@ themeToggle.addEventListener("click", function() {
     }
     else {
         themeToggle.textContent = "🌙 Dark Mode";
+    }
+
+});
+
+
+
+/* BACK TO TOP BUTTON */
+
+const backTopButton = document.querySelector(".back-top");
+
+window.addEventListener("scroll", function() {
+
+    if (window.scrollY > 300) {
+        backTopButton.classList.add("show");
+    } else {
+        backTopButton.classList.remove("show");
     }
 
 });

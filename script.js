@@ -190,10 +190,11 @@ window.addEventListener("scroll", function() {
 });
 
 
-/* WELCOME ALERT AND PROMPT */
 
+// Welcome Message
 alert("Welcome to Dreamlight Studios!");
 
+// Personalized Greeting
 const visitorName = prompt("Please enter your name:");
 
 if (visitorName && visitorName.trim() !== "") {
@@ -203,15 +204,11 @@ if (visitorName && visitorName.trim() !== "") {
     alert("Welcome, valued visitor!");
 }
 
-
-// EXTERNAL LINK CONFIRMATION
-
+// External Link Confirmation
 const externalLinks = document.querySelectorAll(".external-link");
 
 externalLinks.forEach(function(link) {
-
     link.addEventListener("click", function(event) {
-
         const confirmVisit = confirm(
             "You are leaving Dreamlight Studios. Do you want to continue?"
         );
@@ -219,8 +216,32 @@ externalLinks.forEach(function(link) {
         if (!confirmVisit) {
             event.preventDefault();
         }
-
     });
-
 });
 
+// Photography Services Confirmation
+let choice = confirm(
+    "Would you like to explore our photography services?"
+);
+
+if (choice === true) {
+    alert("Great! Explore our beautiful photography services.");
+} else {
+    alert("Thank you for visiting our website!");
+}
+
+// Background Music On/Off
+const backgroundMusic = document.getElementById("backgroundMusic");
+const musicButton = document.getElementById("musicButton");
+
+musicButton.addEventListener("click", function() {
+
+    if (backgroundMusic.paused) {
+        backgroundMusic.play();
+        musicButton.textContent = "Music Off";
+    } else {
+        backgroundMusic.pause();
+        musicButton.textContent = "Music On";
+    }
+
+});

@@ -847,3 +847,65 @@ body:not(.dark) {
     border: 2px solid goldenrod;
     border-radius: 12px;
 }
+
+#musicButton {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: goldenrod;
+    color: black;
+    padding: 12px 20px;
+    border: 2px solid white;
+    border-radius: 8px;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .media-container {
+        grid-template-columns: 1fr;
+    }
+
+    .media-card {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .youtube-container iframe {
+        width: 100%;
+        height: 250px;
+    }
+
+    .map-container iframe {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+}

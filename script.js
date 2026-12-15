@@ -184,3 +184,38 @@ window.addEventListener("scroll", function() {
     }
 
 });
+
+
+/* WELCOME ALERT AND PROMPT */
+
+alert("Welcome to Dreamlight Studios!");
+
+const visitorName = prompt("Please enter your name:");
+
+if (visitorName && visitorName.trim() !== "") {
+    alert("Hello " + visitorName.trim() +
+          "! Welcome to Dreamlight Studios.");
+} else {
+    alert("Welcome, valued visitor!");
+}
+
+
+// EXTERNAL LINK CONFIRMATION
+
+const externalLinks = document.querySelectorAll(".external-link");
+
+externalLinks.forEach(function(link) {
+
+    link.addEventListener("click", function(event) {
+
+        const confirmVisit = confirm(
+            "You are leaving Dreamlight Studios. Do you want to continue?"
+        );
+
+        if (!confirmVisit) {
+            event.preventDefault();
+        }
+
+    });
+
+});

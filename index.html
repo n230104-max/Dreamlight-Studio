@@ -7,34 +7,319 @@
         <title>Dreamlight Studios</title>
 
         <link rel="stylesheet" href="style.css">
+
+        <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     </head>
 
     <body>
         <header>
-            <h2>
-                DREAMLIGHT STUDIOS
-            </h2>
+            <div class="logo">
+                <img src="images/dreamlight-logo.png.jpeg" alt="Dreamlight Studios Logo">
+            </div>
 
             <nav>
                 <a href="#home">Home</a>
                 <a href="#about">About</a>
                 <a href="#services">Services</a>
                 <a href="#gallery">Our Gallery</a>
-                <a href="#contact">Contact</a>
-
+                <a href="#pricing">Investment</a>
+                <a href="#find-us">Our Film</a>
+                <a href="#contact">Contact</a>  
+                <button id="themeToggle">Light Mode</button>
             </nav>
             
         </header>
-        <script src="script.js"></script>
-         
-        <section id="home" class="hero">
+         <section id="home" class="hero">
             <div class="hero-content">
+                 <p id="greeting"></p>
                 <p class="tagline">CAPTURING MOMENTS • CREATING MEMORIES</p>
                 <h1>Dreamlight Studios</h1>
                 <h2>Where Moments Become Masterpieces</h2>
                 <p>We capture your beautiful moments and turn your special occasions into unforgettable memories.</p>
                 <a href="#contact" class="hero-btn">Book Your Event</a>
+                
+                
             </div>
         </section>
+
+       
+<section id="about" class="about">
+
+    <div class="about-image">
+        <img src="images/about.jpg.jpeg"
+             alt="Dreamlight Studios Photography">
+    </div>
+
+    <div class="about-content">
+        <p class="about-tag">ABOUT OUR STUDIO</p>
+
+        <h2>We Turn Moments Into Memories</h2>
+
+        <p>
+            Welcome to Dreamlight Studios, where creativity
+            meets passion. We specialize in capturing beautiful
+            moments and transforming your special occasions
+            into timeless memories.
+        </p>
+
+        <p>
+            From weddings and celebrations to portraits and
+            special events, we bring every story to life
+            through our lens.
+        </p>
+
+        <a href="#contact" class="about-btn">
+            Get In Touch
+        </a>
+    </div>
+
+</section>
+
+
+<section id="services" class="services">
+
+    <h2>Our Services</h2>
+
+    <div class="service-container" id="service-container">
+        
+    </div>
+
+</section>
+<section id="services" class="services">
+
+    <p class="subtitle">WHAT WE OFFER</p>
+    <h2>Our Services</h2>
+
+    <div class="service-container" id="serviceContainer">
+    </div>
+
+</section>
+
+        <script src="script.js"></script>
+
+
+<section class="gallery" id="portfolio">
+    <div class="gallery-heading">
+        <p class="subtitle">OUR GALLERY</p>
+        <h2>Captured Stories</h2>
+        <p>
+            Every photograph tells a story.
+            Explore our collection of beautiful moments.
+        </p>
+    </div>
+
+    <div class="gallery-container">
+
+        <div class="gallery-card">
+            <img src="images/wedding.jpg.jpeg" alt="Wedding Stories">
+            <div class="gallery-info">
+                <h3>Wedding Stories</h3>
+                <p>Beautiful moments of togetherness.</p>
+            </div>
+        </div>
+
+        <div class="gallery-card">
+            <img src="images/bridal.jpg.jpeg" alt="Bridal Portraits">
+            <div class="gallery-info">
+                <h3>Bridal Portraits</h3>
+                <p>Elegance in every frame.</p>
+            </div>
+        </div>
+
+        <div class="gallery-card">
+            <img src="images/prewedding.jpg.jpeg" alt="Pre-Wedding Moments">
+            <div class="gallery-info">
+                <h3>Pre-Wedding Moments</h3>
+                <p>Love captured before forever.</p>
+            </div>
+        </div>
+
+        <div class="gallery-card">
+            <img src="images/decoration.jpg.jpeg" alt="Wedding Decorations">
+            <div class="gallery-info">
+                <h3>Wedding Decorations</h3>
+                <p>Beauty in every little detail.</p>
+            </div>
+        </div>
+
+        <div class="gallery-card">
+            <img src="images/details.jpg.jpeg" alt="Wedding Details">
+            <div class="gallery-info">
+                <h3>Wedding Details</h3>
+                <p>Little details, lasting memories.</p>
+            </div>
+        </div>
+
+        <div class="gallery-card">
+            <img src="images/candid.jpg.jpeg" alt="Candid Moments">
+            <div class="gallery-info">
+                <h3>Candid Moments</h3>
+                <p>Real smiles and genuine emotions.</p>
+            </div>
+        </div>
+
+        <div class="gallery-card">
+            <img src="images/events.jpg.jpeg" alt="Event Celebrations">
+            <div class="gallery-info">
+                <h3>Event Celebrations</h3>
+                <p>Celebrating life's special occasions.</p>
+            </div>
+        </div>
+
+        <div class="gallery-card">
+            <img src="images/phtotographer.jpg.jpeg" alt="Behind the Lens">
+            <div class="gallery-info">
+                <h3>Behind the Lens</h3>
+                <p>Creating memories through our lens.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- PRICING SECTION -->
+<section id="pricing" class="pricing">
+    <div class="pricing-heading">
+        <p class="subtitle">INVESTMENT</p>
+        <h2>Our Photography Packages</h2>
+        <p>Every moment deserves to be captured beautifully.</p>
+    </div>
+
+    <table class="pricing-table">
+        <caption>Dreamlight Studios – Packages</caption>
+
+        <thead>
+            <tr>
+                <th>Package</th>
+                <th>Services Included</th>
+                <th>Price</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Essential</td>
+                <td>Portrait Photography</td>
+                <td>₹5,000</td>
+            </tr>
+
+            <tr>
+                <td>Premium</td>
+                <td>Pre-Wedding Photography</td>
+                <td>₹15,000</td>
+            </tr>
+
+            <tr>
+                <td>Luxury</td>
+                <td>Wedding Photography & Videography</td>
+                <td>₹30,000</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<!-- FIND US / WATCH US SECTION -->
+<section id="find-us" class="find-us">
+
+    <p class="subtitle">EXPERIENCE OUR WORK</p>
+
+    <h2>See Our World Through The Lens</h2>
+
+    <p class="find-description">
+        Every frame tells a story.
+        Explore the beauty of our photography.
+    </p>
+
+    <div class="video-container">
+        <iframe
+            src="https://www.youtube.com/embed/VIDEO_ID"
+            title="Dreamlight Studios Photography Film"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact">
+
+    <div class="contact-heading">
+        <p>GET IN TOUCH</p>
+        <h2>Let's Create Memories Together</h2>
+        <span>Have a special occasion? Tell us about it.</span>
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+            <h3>Dreamlight Studios</h3>
+            <p>Email: dreamlightstudios@gmail.com</p>
+            <p>Instagram: @dreamlightstudios</p>
+        </div>
+
+        <form id="contactForm">
+
+            <label for="name">Your Name</label>
+            <input type="text" id="name"
+                   placeholder="Enter your name">
+
+            <label for="email">Your Email</label>
+            <input type="email" id="email"
+                   placeholder="Enter your email">
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone"
+                   placeholder="Enter your phone number">
+
+            <label for="message">Your Message</label>
+            <textarea id="message"
+                      placeholder="Tell us about your event"></textarea>
+
+            <p id="formMessage"></p>
+
+            <button type="submit">Send Enquiry</button>
+
+        </form>
+    </div>
+</section>
+        
+<!-- FOOTER SECTION -->
+
+<footer class="footer" id="footer">
+
+    <h2>Dreamlight Studios</h2>
+
+    <p>Where moments become masterpieces.</p>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#pricing">Investment</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-social">
+        <a href="https://www.instagram.com/" target="_blank">
+            Instagram
+        </a>
+
+        <a href="https://github.com/" target="_blank">
+            GitHub
+        </a>
+    </div>
+
+    <p class="copyright">
+        © <span id="year"></span> Dreamlight Studios.
+        All Rights Reserved.
+    </p>
+
+    <a href="#home" class="back-top">Back to Top ↑</a>
+
+</footer>
+
+
     </body>
 </html>

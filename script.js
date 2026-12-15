@@ -99,7 +99,7 @@ enquireButtons.forEach(function(button, index) {
 });
 
 
-// CONTACT FORM VALIDATION
+/* CONTACT FORM VALIDATION */
 
 const contactForm = document.getElementById("contactForm");
 
@@ -109,6 +109,7 @@ contactForm.addEventListener("submit", function(event) {
 
     const name = document.getElementById("name").value.trim();
     const email = document.getElementById("email").value.trim();
+    const phone = document.getElementById("phone").value.trim();
     const message = document.getElementById("message").value.trim();
 
     const formMessage = document.getElementById("formMessage");
@@ -118,6 +119,9 @@ contactForm.addEventListener("submit", function(event) {
     }
     else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
         formMessage.textContent = "Please enter a valid email.";
+    }
+    else if (!/^[0-9]{10}$/.test(phone)) {
+        formMessage.textContent = "Enter a valid 10-digit phone number.";
     }
     else if (message.length < 10) {
         formMessage.textContent = "Message must contain at least 10 characters.";
@@ -219,3 +223,4 @@ externalLinks.forEach(function(link) {
     });
 
 });
+

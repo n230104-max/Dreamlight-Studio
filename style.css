@@ -672,3 +672,84 @@ body:not(.dark) {
     background: white;
 }
 
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media screen and (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .logo img {
+        max-width: 150px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 6px;
+    }
+
+    nav button {
+        font-size: 12px;
+        padding: 8px 12px;
+    }
+
+    .hero {
+        padding: 70px 15px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+        padding: 30px 15px;
+    }
+
+    .about-image img {
+        width: 100%;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+        padding: 10px;
+    }
+
+    .pricing-table {
+        font-size: 12px;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .video-container iframe {
+        width: 100%;
+    }
+
+    .footer-links,
+    .footer-social {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+}
+

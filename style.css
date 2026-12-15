@@ -830,3 +830,20 @@ body:not(.dark) {
     }
 }
 
+.map-container {
+    margin-top: 50px;
+    padding: 30px;
+    text-align: center;
+    background-color: black;
+}
+
+.map-container h2 {
+    color: goldenrod;
+    margin-bottom: 25px;
+}
+
+.map-container iframe {
+    width: 90%;
+    border: 2px solid goldenrod;
+    border-radius: 12px;
+}
